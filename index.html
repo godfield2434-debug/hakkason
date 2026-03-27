@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>新潟モノレール</title>
+<style>
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: white;
+}
+
+/* ▼ ヘッダー */
+header {
+  position: relative;
+  padding: 30px;
+  font-size: 28px;
+  background-color: white;
+  text-align: left;
+  color: black;
+  font-weight: bold;
+}
+
+/* ▼ 線路（上に表示） */
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: repeating-linear-gradient(
+    to right,
+    #444 0px,
+    #444 20px,
+    #999 20px,
+    #999 40px
+  );
+}
+
+/* ▼ レール2本目 */
+header::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #222;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.button {
+  display: block;
+  width: 250px;
+  margin: 20px auto;
+  padding: 15px;
+  font-size: 18px;
+  color: #333;
+  background: white;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #ddd;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: 80px;
+  padding: 20px;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  🚝 新潟モノレール株式会社
+</header>
+
+<div class="container">
+  <a class="button" href="#">運賃</a>
+  <a class="button" href="time/Niigata.html">時刻表</a>
+  <a class="button" href="#">お知らせ</a>
+</div>
+
+<footer>
+  <h1>© 2026 新潟モノレール（架空）</h1>
+</footer>
+
+</body>
+</html>
